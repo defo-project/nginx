@@ -1,0 +1,105 @@
+Format: 1.8
+Date: Wed, 06 Aug 2025 16:09:43 +0200
+Source: nginx
+Binary: libnginx-mod-http-geoip libnginx-mod-http-geoip-dbgsym libnginx-mod-http-image-filter libnginx-mod-http-image-filter-dbgsym libnginx-mod-http-perl libnginx-mod-http-perl-dbgsym libnginx-mod-http-xslt-filter libnginx-mod-http-xslt-filter-dbgsym libnginx-mod-mail libnginx-mod-mail-dbgsym libnginx-mod-stream libnginx-mod-stream-dbgsym libnginx-mod-stream-geoip libnginx-mod-stream-geoip-dbgsym nginx nginx-common nginx-core nginx-dbgsym nginx-dev nginx-doc nginx-extras nginx-full nginx-light
+Architecture: amd64 all
+Version: 1:1.31.11.32.gf3abc66cb-20261219.111512056866443
+Distribution: testing
+Urgency: medium
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Changed-By: Jochen Sprickerhof <jspricke@debian.org>
+Description:
+ libnginx-mod-http-geoip - GeoIP HTTP module for Nginx
+ libnginx-mod-http-image-filter - HTTP image filter module for Nginx
+ libnginx-mod-http-perl - Perl module for Nginx
+ libnginx-mod-http-xslt-filter - XSLT Transformation module for Nginx
+ libnginx-mod-mail - Mail module for Nginx
+ libnginx-mod-stream - Stream module for Nginx
+ libnginx-mod-stream-geoip - GeoIP Stream module for Nginx
+ nginx      - small, powerful, scalable web/proxy server
+ nginx-common - small, powerful, scalable web/proxy server - common files
+ nginx-core - nginx web/proxy server (standard version)
+ nginx-dev  - nginx web/proxy server - development headers
+ nginx-doc  - small, powerful, scalable web/proxy server - documentation
+ nginx-extras - nginx web/proxy server (extended version)
+ nginx-full - nginx web/proxy server (standard version with 3rd parties)
+ nginx-light - nginx web/proxy server (basic version)
+Changes:
+ nginx (1:1.31.11.32.gf3abc66cb-20261219.111512056866443) UNRELEASED; urgency=medium
+ .
+   * Add DEfO support
+Checksums-Sha1:
+ 9117d55e0ef4d122426af774394f7b494cbd8790 41224 libnginx-mod-http-geoip-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ f8459bd5ecf7e76f408996dfa3cbf9424772fac8 14776 libnginx-mod-http-geoip_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ d359492a3fd027da1d046b88b90766fdbc3c7d50 48992 libnginx-mod-http-image-filter-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 8d40b8dfdc53031978b24338c574cbb2cb5971c2 18732 libnginx-mod-http-image-filter_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ bae288896f3b47543ed58934f316832a1b4918c0 141136 libnginx-mod-http-perl-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 9cbfc10d845dd6872b1cc3803ec13caf1ce52db5 28072 libnginx-mod-http-perl_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 04db560d303346452d5a86fdbcd55b4d9c1f7fc4 68476 libnginx-mod-http-xslt-filter-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ e58d8a1ea51b339c15c15a58ce2e061fd085d611 17640 libnginx-mod-http-xslt-filter_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ f8f2098e87fce319d28a33c80cb9d7bc11d68716 164748 libnginx-mod-mail-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 317e9993dfdf3e11040e10cbb26785e7dc32de18 53132 libnginx-mod-mail_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 4ccfa250d713cc895f7bb06eb1247fdb30dca432 375576 libnginx-mod-stream-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 86256398bde98d85e295dcc082721326a7960b03 27376 libnginx-mod-stream-geoip-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ fd82b2eab1145644f9828348fb97990c8a692926 13968 libnginx-mod-stream-geoip_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 7affff3c1bd3dd0c275599eb34b22928ad6072c9 97324 libnginx-mod-stream_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ dd155447e92084e7c7f8ebe91322d410671fe34f 35408 nginx-common_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ 5d23eea25619295358990e41ee6e9ca5f40440b3 9456 nginx-core_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ e11870bf39695af0d3962040b71f8ad1dd48f886 2955084 nginx-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 8722c016842a0574c66c42ded56db677ea099077 127024 nginx-dev_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ 3c5d3c6a2f9de2a6e11ffe877f193e04c0025d7d 23108 nginx-doc_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ 7cbd3e2fd3f0e608f0f0c4017d0a73ce0c9e2fc4 9636 nginx-extras_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ 8e2bdcda411019ff7b2a741416ae74d0db3f9d41 9500 nginx-full_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ aa8f1bb3effee331865b625af5f532ddefd422a0 9248 nginx-light_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ 0b4587abc714de166a3f7e419b0dc64c6394a079 17204 nginx_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.buildinfo
+ 92117f6eb118974bb0922731c857b26d974836a1 630544 nginx_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+Checksums-Sha256:
+ 84e4cb83728bbcfc0a01311f223a3a9b5c43e502e04d35f41319899ffaa67f7b 41224 libnginx-mod-http-geoip-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 90b903ac4a4eef80ae8fc8a59fc3f4bc8435b18bb8924442ccd10c35edd3ef81 14776 libnginx-mod-http-geoip_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 52934182b79c2daf9e4c205de5e6952ea27435acc8599d2f648915678ad473f2 48992 libnginx-mod-http-image-filter-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ d0e59acef6b81d044749333fa269a0137691f4371e19302b3fed08126b8a430a 18732 libnginx-mod-http-image-filter_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ b7ab8d71cd55408eafb66b3bcc6b943eb2e42204a5634f44fdefff52af0fed2e 141136 libnginx-mod-http-perl-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ b17c470857a23f2b5238230edf0d27ae3ee9a566f999dd38537213a6d3fdced9 28072 libnginx-mod-http-perl_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 9a6c94c040e20fb8b05e12cdd7546bf0ea33e1e405a60502f630bafd01361030 68476 libnginx-mod-http-xslt-filter-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ e501530f9430d355ee99bd9907fc4d209d9c800829a2eb3ea6515ad1b4a1ef54 17640 libnginx-mod-http-xslt-filter_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ c73eddbb5aed10ff1649083d37329b8f662d2badb31248e360d2c1a29dd3d6fa 164748 libnginx-mod-mail-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ dd39babbc601800274f197b75666ab9d4f2bf57a996ecaa42b0d4f13346ddd90 53132 libnginx-mod-mail_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 88ac1ed6598f1f5196bf05fab5afcea0fa0a13732c0d3c3568987fb2a7867dfa 375576 libnginx-mod-stream-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ c3677842db2839f1d2969f2379d4d0b327111d4cfac68f7a206d79bdf8625f7e 27376 libnginx-mod-stream-geoip-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 868c090f6208692812104535142e73c19024c46ed24be7d9c095ecc88d6fd0b7 13968 libnginx-mod-stream-geoip_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 77c428d63f404ddf56307508d46b0bf61b771882e632cabeab43e14c0d590ced 97324 libnginx-mod-stream_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 6ab3184db6ed4ab100873df2a66113d09dccdfa6a872ec33d7f9f50fc6d6c95e 35408 nginx-common_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ eb4fdc307e4fa7a46fd75de07c0a1684a86f2bffe9d284fda8f67819e79c2650 9456 nginx-core_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ e62861e6455970713fde302eaa79914cedeedef1e298b5018d1011b01f140251 2955084 nginx-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ ddc5e92bea547f332a44ac588a4a2fabac85138518b1c5c5c761e6b419b7fe72 127024 nginx-dev_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ 96f638addbe39f32b1e2fb98a30589154157deaf12b2e5d5ac04006b4d277e8d 23108 nginx-doc_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ b5e2265f7f4154b7514a87949146e56f46e3d05d018af82d3ac9328b959b8997 9636 nginx-extras_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ bc5f572eb8bbeee664cf1e5fd9d9ba25638a183e2526d7ab969c0362c4e35e44 9500 nginx-full_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ bbe928034807ccc5fa1ad893f5c52f226b7924d9c26d05abd7e35367ce922430 9248 nginx-light_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ 3256258d606ebea6a6d989df4137b369481223f806004939591b207b369bedfe 17204 nginx_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.buildinfo
+ 9d15fac86344e30fe3f14fdd21003e1a04fe77370f80b58442eec14c3cafcbe8 630544 nginx_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+Files:
+ d2c0e25f62f488026c7db2a22acb2974 41224 debug optional libnginx-mod-http-geoip-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 5f750c598b6246a17f063f2ab7d5f949 14776 httpd optional libnginx-mod-http-geoip_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ fdeaaa453f254efb70f6f48966f3e0d5 48992 debug optional libnginx-mod-http-image-filter-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 5565c35578b4c6745d083100cdac4084 18732 httpd optional libnginx-mod-http-image-filter_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 6c775897651702b8e2a36e9d37d40f45 141136 debug optional libnginx-mod-http-perl-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ fa4a1a4c8fb5e74cbe9d583d42b9ae27 28072 httpd optional libnginx-mod-http-perl_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 88c30f0606b0316f0a77b3037786741c 68476 debug optional libnginx-mod-http-xslt-filter-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 88e6cf7a9e26d85a6ff3825004e2b4fa 17640 httpd optional libnginx-mod-http-xslt-filter_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ c8f3650bb2c67ac481ae304a647586ef 164748 debug optional libnginx-mod-mail-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 5495c93ecf2dcb82b3a235366fb30763 53132 httpd optional libnginx-mod-mail_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 70c83cb07fd7aca64fdcea9210211f8e 375576 debug optional libnginx-mod-stream-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ e48dd03b65610cab6a39bd4044fcede5 27376 debug optional libnginx-mod-stream-geoip-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 4ed65a8e2f0c1a6c0e950e89203ef9c3 13968 httpd optional libnginx-mod-stream-geoip_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ cce2f0e29166bcf1cab4f3396d0c4ccd 97324 httpd optional libnginx-mod-stream_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ b34f48b70bf0db4668aa430a4060fbb1 35408 httpd optional nginx-common_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ e16241102f222cc241ae36550b1c5932 9456 httpd optional nginx-core_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ 240ce86f0dd6d5d33a90d87553ab058a 2955084 debug optional nginx-dbgsym_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
+ 344af6ece2bdea1cbcabcc8b8aa2d65e 127024 httpd optional nginx-dev_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ c6b5a8783110428011517f2c883b4640 23108 doc optional nginx-doc_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ 6de4e85171fbb620328860b150c9f46d 9636 httpd optional nginx-extras_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ 0cd8b9a575ecd84853aecdeefa1a18f9 9500 httpd optional nginx-full_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ 2b4d77137165933edff2b63e96e0586c 9248 httpd optional nginx-light_1.31.11.32.gf3abc66cb-20261219.111512056866443_all.deb
+ f92aba68eca81a2c8fd5fd877041387e 17204 httpd optional nginx_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.buildinfo
+ 63532d5fd18dae5dbb5bf934a141d0ea 630544 httpd optional nginx_1.31.11.32.gf3abc66cb-20261219.111512056866443_amd64.deb
