@@ -1,0 +1,572 @@
+Package: libnginx-mod-http-geoip-dbgsym
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 61
+Depends: libnginx-mod-http-geoip (= 1:1.31.11.49.g86cdbf604-20270101.141222873339860)
+Filename: ./libnginx-mod-http-geoip-dbgsym_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 41304
+MD5sum: 5d17cb27de0acedeb512609d700bc822
+SHA1: e4353a70857a60a61ba337a8f2ce378fda72b4d1
+SHA256: aafca4ec032ad54ee866415e193c1aeb290db5cd418afea9536f243ab70eb0ff
+SHA512: 392954431ffdf7ceea98f9231bb2bebcaa22d26d332c03a5b70978d1a8eb6920754c4a57115f3b1386dfb69f7d3164a67971bc23399d9a30572e3020bd9aef66
+Description: debug symbols for libnginx-mod-http-geoip
+Build-Ids: bb35de8ac592617c64a5d9fbcc4c09ac8f1b4ab9
+
+Package: libnginx-mod-http-geoip
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 50
+Depends: nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~), nginx-abi-1.31.5-2, libc6 (>= 2.14), libgeoip1t64 (>= 1.6.12)
+Filename: ./libnginx-mod-http-geoip_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 14848
+MD5sum: dd3ad6049d51732e256d158b688ad4a7
+SHA1: c2bf033952cdd50e8f4b0c72a28ed880ab263100
+SHA256: 9311e3452bfbe4dbd0c2c1ba6ab307cb7c98680c98758b4603f90dc644cbbebb
+SHA512: 4346add74efc5ace7c05a347cfb76403d877475e8298f1f65b32b74546bee8bc89750aff747d99203a424c5967c726c5c86b4d4ce35220994784ca64d0c19952
+Homepage: https://nginx.org
+Description: GeoIP HTTP module for Nginx
+ The ngx_http_geoip module creates variables with values depending on the
+ client IP address, using the precompiled MaxMind databases.
+ .
+ Those variables include country, region, city, latitude, longitude, postal
+ code, etc.
+
+Package: libnginx-mod-http-image-filter-dbgsym
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 69
+Depends: libnginx-mod-http-image-filter (= 1:1.31.11.49.g86cdbf604-20270101.141222873339860)
+Filename: ./libnginx-mod-http-image-filter-dbgsym_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 49300
+MD5sum: 1dd85a2f98cecbfcf4312b004a8969f8
+SHA1: 7452d10d0e65d49cfaf17831ddb6abdab3725185
+SHA256: d360f1a6c8dda09f4c149e0fafde0dad1b579083e3db29601c01205053c8ef69
+SHA512: e78cad862b8e578672033543d1a4b57dddf6a114f7ae2e7eb0776417114f43f82e618c366093f92f565d8ec5854efcf27e45cae209846c81c5bb8bb9bd1870a0
+Description: debug symbols for libnginx-mod-http-image-filter
+Build-Ids: 2e41977c70789a5924a8d269c7a335106853e43f
+
+Package: libnginx-mod-http-image-filter
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 58
+Depends: nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~), nginx-abi-1.31.5-2, libc6 (>= 2.14), libgd3 (>= 2.1.0~alpha~)
+Filename: ./libnginx-mod-http-image-filter_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 18980
+MD5sum: 23f492d54c1b14e25dabc88a06448bb6
+SHA1: c45d4d9c7bf29c5a5d2baacfbcd9530313b772d7
+SHA256: d19cc477a05401fad12e998fa7b21b5c72239e0dd537a6c65ce59ee602741d71
+SHA512: dcf09e5a3c52ed145ce87a29401bd99732fb641094b82777540420bc2b8a4562e296ebdf6f246d6041c258aba9999f50799b8d4a8efe91fa871d367abca67f64
+Homepage: https://nginx.org
+Description: HTTP image filter module for Nginx
+ The ngx_http_image_filter module is a filter that transforms images in JPEG,
+ GIF, and PNG formats.
+ .
+ The module supports filters such as rotate, resize, crop, quality, sharpening,
+ interlacing and more.
+
+Package: libnginx-mod-http-perl-dbgsym
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 176
+Depends: libnginx-mod-http-perl (= 1:1.31.11.49.g86cdbf604-20270101.141222873339860)
+Filename: ./libnginx-mod-http-perl-dbgsym_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 141332
+MD5sum: 203e664dae0ed1460c8be987838e727b
+SHA1: 04ebc0ca771dc54cb05fe3362de37b2196122601
+SHA256: 4ce85318162e6e933802270904439789d0290b57f87fbe7644b591bb8cce9917
+SHA512: 1b1c5c82eeb0d3e34610994305a2db2953b75957823c9e67b023a390ec0b43b44e99bb6dea5e29a209ac9f6865c968e2c5e54bce2a7aeefc43dafec0eac374d7
+Description: debug symbols for libnginx-mod-http-perl
+Build-Ids: cbd00009cef2051d3f4e2c5e5eb77c49af9dff43 f002cea7cd6082be97ed1365037744c44b9b670c
+
+Package: libnginx-mod-http-perl
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 100
+Depends: nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~), nginx-abi-1.31.5-2, perl (>= 5.44.0-3), perlapi-5.44.0, libc6 (>= 2.34), libperl5.44 (>= 5.44.0)
+Filename: ./libnginx-mod-http-perl_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 28120
+MD5sum: da23b27648250bc15b06cf3ae12c1de1
+SHA1: b243a6e4b4f58d6c311898647e222ff77d30283e
+SHA256: 6a6fabbc0702a22f0b73f5aabfbd5847f960293d44d887965f2204f016e25bf9
+SHA512: 517c89d7605539d654d7477f336b40e2342dad95e0e61b9938f03cff02dbd7cfd1b0cf4287892d6431d8e818a4cbfc0c929637a58f25037f1b4abfdb4dcca418
+Homepage: https://nginx.org
+Description: Perl module for Nginx
+ Embed Perl runtime into nginx.
+ .
+ The ngx_http_perl module is used to implement location and variable handlers
+ in Perl and insert Perl calls into SSI.
+ .
+ Note that this module is marked experimental.
+
+Package: libnginx-mod-http-xslt-filter-dbgsym
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 88
+Depends: libnginx-mod-http-xslt-filter (= 1:1.31.11.49.g86cdbf604-20270101.141222873339860)
+Filename: ./libnginx-mod-http-xslt-filter-dbgsym_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 68596
+MD5sum: d29b01e07ea0b63e46732a2b6759ffab
+SHA1: 7c81dd697423a4fc6e06521f481a77c990bb459c
+SHA256: 6c8a85dc3632f1f7e45787c7f2e9b0422a71d304f57d47ef3cb145a7e7fc1833
+SHA512: a7a6272fbbce5fbc1ef1c0350ea9176bb40fd670c50503dede84a3622fe5fb47be594291dcddbb640a906ffbf26e67ab30a981239250e053911550b64006ce64
+Description: debug symbols for libnginx-mod-http-xslt-filter
+Build-Ids: 767fc1826eabdad99195d3b43b2c3fa8963f8c84
+
+Package: libnginx-mod-http-xslt-filter
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 58
+Depends: nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~), nginx-abi-1.31.5-2, libc6 (>= 2.14), libxml2-16 (>= 2.14.1), libxslt1.1 (>= 1.1.25)
+Filename: ./libnginx-mod-http-xslt-filter_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 17752
+MD5sum: 9a158cd4366bf92ab95bdaeb2594f382
+SHA1: 6994b1a68ed81f8cd578930132f50bab45e80745
+SHA256: 1b7d048f064a62a28ce4f55f75977b033d7beac5b57678087614aafbb0abacd3
+SHA512: 02cdec39f98a34d13be99a1a50c21aebc79fe2e64b5bdc2db8e0859a7366d40a3448f42d3038454c4e512822c9fb1ff7ad1b0f911190ddce40906d87f6c4ddc9
+Homepage: https://nginx.org
+Description: XSLT Transformation module for Nginx
+ The ngx_http_xslt_filter module is a filter that transforms XML responses
+ using one or more XSLT stylesheets.
+ .
+ The transformation can be adjusted by setting the relevant configuration
+ parameters.
+
+Package: libnginx-mod-mail-dbgsym
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 209
+Depends: libnginx-mod-mail (= 1:1.31.11.49.g86cdbf604-20270101.141222873339860)
+Filename: ./libnginx-mod-mail-dbgsym_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 165344
+MD5sum: 0a147d514d8760c43b706098f295abb2
+SHA1: 4064934596e00e4301cd1238ebd7013c93d72739
+SHA256: 9a13192594e5ebeb17d99b343ddd8d606e77bc29db7aefa6bf6aa484de89ce76
+SHA512: a1282bdf537408722bb0e31ebdbeeb04365a0a934b2c8e842d7faab1787ad5531bff55a8a0ea1279647333ea3399e7fc574a40305958b83d4bb1b1d0986ea182
+Description: debug symbols for libnginx-mod-mail
+Build-Ids: 313eaa93595da4811ae7320922c955dd2489080c
+
+Package: libnginx-mod-mail
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 149
+Depends: nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~), nginx-abi-1.31.5-2, libc6 (>= 2.14)
+Filename: ./libnginx-mod-mail_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 53184
+MD5sum: 9010699762b0a19edd792a932887319c
+SHA1: 53de1bb32a2d636492cde039f18b6d1c0decd7c0
+SHA256: 8c9a10e83955015b7b8d52114816169a9334e0eed9170386609c8c5e322010fb
+SHA512: 9f12abb5f8962b558e82682242bed57a4917a52ef730d23bbf1245d2436a1e6cd0f67217059079b80541c253e986a3b05b24425432ed4bf590f710e4cd49dd68
+Homepage: https://nginx.org
+Description: Mail module for Nginx
+ The nginx_mail module adds mail proxy support to nginx.
+ .
+ The module supports proxying all the standard mail protocols such as IMAP,
+ POP3 & SMTP.
+
+Package: libnginx-mod-stream-dbgsym
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 455
+Depends: libnginx-mod-stream (= 1:1.31.11.49.g86cdbf604-20270101.141222873339860)
+Filename: ./libnginx-mod-stream-dbgsym_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 375864
+MD5sum: 908c7192b14411c5c17ff16470bcc107
+SHA1: 42ddb57c770eda7e6d188c3cad1c5a3945efd3dd
+SHA256: b638c8aa6fcc9c171e46b1f6d422a61356164b3ccd01d420323f67417682a66f
+SHA512: 95dd805fd1b26cbc28ec0bcc6ee813709b2356fbb14ab4382aad45287b577147356772a54383754d803d0c0e9990d5ea4231c19081dce81378572cd6b513e391
+Description: debug symbols for libnginx-mod-stream
+Build-Ids: cde5693c2006a932177af0e860b6b99b94476a73
+
+Package: libnginx-mod-stream-geoip-dbgsym
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 47
+Depends: libnginx-mod-stream-geoip (= 1:1.31.11.49.g86cdbf604-20270101.141222873339860)
+Filename: ./libnginx-mod-stream-geoip-dbgsym_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 27484
+MD5sum: cc718b7e7575920467c91f720a3be604
+SHA1: cb809f2ce96583bdc68d43177e75996afc3c3ad8
+SHA256: 91330472e0cdc380c5fbf5e06e3cb01552033b03170c6c5ce3ba234ee2598cba
+SHA512: 15d113dbdf8a6be0cc434ac0d436386b33c980ff66c6a0611a410a058ac0b6c5e4ec48d4b54da9e9d7d8b24a6bb4826ec2c8ffd56f9e408285928d0ac6c0f881
+Description: debug symbols for libnginx-mod-stream-geoip
+Build-Ids: 366753c1eeaee006bd524616315719c0dc7172d5
+
+Package: libnginx-mod-stream-geoip
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 46
+Depends: libnginx-mod-stream, nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~), nginx-abi-1.31.5-2, libc6 (>= 2.14), libgeoip1t64 (>= 1.6.12)
+Filename: ./libnginx-mod-stream-geoip_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 14044
+MD5sum: 3ed764e6a88b76fcd3d4a00ba651bb6d
+SHA1: 8d26fca9df85ca86f41afdb5cb8df645edc70391
+SHA256: 9af4e95d9f6ecc1d90295bdc097139881078045b1ffc9c14619839bf57756c6d
+SHA512: 0aaddc340ad08f1cf655a2dbeb098c2da815395ef2728b929adade6ba53c5535bf306be43e0d53d014dd20920b401b80282a0ba2899d111412172de80aa9a022
+Homepage: https://nginx.org
+Description: GeoIP Stream module for Nginx
+ The ngx_stream_geoip module creates variables with values depending on the
+ client IP address, using the precompiled MaxMind databases.
+ .
+ Those variables include country, region, city, latitude, longitude, postal
+ code, etc.
+
+Package: libnginx-mod-stream
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 271
+Depends: nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~), nginx-abi-1.31.5-2, libc6 (>= 2.33)
+Filename: ./libnginx-mod-stream_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 97708
+MD5sum: e6be7d432b96b6e232ff5611e934e3ae
+SHA1: 8a8ed40bb262e16c30f35090d1ead2e9d7a89fb5
+SHA256: a5463a60bf4b64f570f55950e55b5d96ca88d97ee5bd8c5a834fdbd1c2966724
+SHA512: d6a5006d90ebd5e8c241024945216df36104fe33fc0d199fddc594ccaad5a3e0f3aba6277c66329d2bc61187bbf3689b201a2e4b335d74c0f52bf8d0b104f2a2
+Homepage: https://nginx.org
+Description: Stream module for Nginx
+ The nginx_stream module adds stream proxy support to nginx.
+ .
+ Stream module supports loadbalancing & proxying to TCP servers. The module
+ also supports ACLs/connection limiting and configuring multiple operational
+ parameters.
+
+Package: nginx-common
+Architecture: all
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Multi-Arch: foreign
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 226
+Depends: debconf (>= 0.5) | debconf-2.0
+Suggests: fcgiwrap, nginx-doc, ssl-cert, logrotate
+Breaks: nginx (<< 1.22.1-8)
+Replaces: nginx (<< 1.22.1-8)
+Filename: ./nginx-common_1.31.11.49.g86cdbf604-20270101.141222873339860_all.deb
+Size: 35408
+MD5sum: b76ed7683002ef61b749c213f442577f
+SHA1: d5a67b0b60261c6bf31c973ad708ae55b158884a
+SHA256: 79a98792268cbcb146c74bcde4c96481472ff9fcdd054178eb95b21207f7446d
+SHA512: 831d40497e80d98c4f25b32ae18fe358aad851ce81e07c21df83aa8fe8b7b0ea06f5614a980b156ceaedef8cfcf352c52fee4b2a39503db36c46c759622e3985
+Homepage: https://nginx.org
+Description: small, powerful, scalable web/proxy server - common files
+ Nginx ("engine X") is a high-performance web and reverse proxy server
+ created by Igor Sysoev. It can be used both as a standalone web server
+ and as a proxy to reduce the load on back-end HTTP or mail servers.
+ .
+ This package contains base configuration files used by all versions of
+ nginx.
+
+Package: nginx-core
+Architecture: all
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 17
+Depends: libnginx-mod-http-geoip2, libnginx-mod-http-image-filter, libnginx-mod-http-xslt-filter, libnginx-mod-mail, libnginx-mod-stream, libnginx-mod-stream-geoip2, nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~)
+Breaks: nginx-full (<< 1.18.0-1)
+Replaces: nginx-full (<< 1.18.0-1)
+Filename: ./nginx-core_1.31.11.49.g86cdbf604-20270101.141222873339860_all.deb
+Size: 9460
+MD5sum: fb62df1f69b081531c3013212de3d69f
+SHA1: 0fa50bbf5068dd89e360def11e7e454e0b4d81c8
+SHA256: 063b52b8d2fcb09cb2154a73337592a5025dad01f364087004450e0429e49055
+SHA512: b721c0611b580ed4770a27065815918b4e6280e4817af90b73a92bc6fbe043d8d948c7108d3d512760d0407b3b286165ede8f25e0669d83e03d99d2f6669c0c4
+Homepage: https://nginx.org
+Description: nginx web/proxy server (standard version)
+ Nginx ("engine X") is a high-performance web and reverse proxy server
+ created by Igor Sysoev. It can be used both as a standalone web server
+ and as a proxy to reduce the load on back-end HTTP or mail servers.
+ .
+ This metapackage provides a version of nginx identical to that of nginx-full,
+ but without any third-party modules, and only modules in the original
+ nginx code base.
+ .
+ STANDARD HTTP MODULES: Core, Access, Auth Basic, Auto Index, Browser, Empty
+ GIF, FastCGI, Geo, Limit Connections, Limit Requests, Map, Memcached, Proxy,
+ Referer, Rewrite, SCGI, Split Clients, UWSGI.
+ .
+ OPTIONAL HTTP MODULES: Addition, Auth Request, Charset, WebDAV, GeoIP, Gunzip,
+ Gzip, Gzip Precompression, Headers, HTTP/2, Image Filter, Index, Log, Real IP,
+ Slice, SSI, SSL, SSL Preread, Stub Status, Substitution, Thread  Pool,
+ Upstream, User ID, XSLT.
+ .
+ OPTIONAL MAIL MODULES: Mail Core, Auth HTTP, Proxy, SSL, IMAP, POP3, SMTP.
+ .
+ OPTIONAL STREAM MODULES: Stream Core, GeoIP
+
+Package: nginx-dbgsym
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 3387
+Depends: nginx (= 1:1.31.11.49.g86cdbf604-20270101.141222873339860)
+Filename: ./nginx-dbgsym_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 2957076
+MD5sum: f0d71c4eab7fffa252ca53ea1c7fc166
+SHA1: d42284e00c97d9683c30fd93fe48da1b0f553d56
+SHA256: c805f0ea7fea4e21239f223bf2926f777007d83f867bb64dd772ad3e65693c97
+SHA512: 82e8e493fc7154e31fb500e99c2cd52192cfbf434c4bcf61b0c67cb3e7390f4c63f668b96c84bd7ac4048de447354aaf923d18ad975317ca1dc65e49999fa26a
+Description: debug symbols for nginx
+Build-Ids: cecef829046f1582fbc6a3deae813a09a48d0e81
+
+Package: nginx-dev
+Architecture: all
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Multi-Arch: foreign
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 890
+Provides: dh-sequence-nginx
+Depends: debhelper-compat (= 14), libexpat-dev, libgd-dev, libgeoip-dev, libpcre2-dev, libperl-dev, libssl-dev, libxslt1-dev, zlib1g-dev, nginx-abi-1.31.5-2, nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~), nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), perl:any
+Filename: ./nginx-dev_1.31.11.49.g86cdbf604-20270101.141222873339860_all.deb
+Size: 127048
+MD5sum: 51df81f6856fa156c40182921f85e1ba
+SHA1: 5a834e4af3c66991ee9d6130eba29c0b29f3da2a
+SHA256: 6d1f4712153b8e6f17fc364b8ee77ef4d03ba9a2a2a871629689948f52a6896c
+SHA512: a5a158223d77112ac5621b467a7abb9c774d64cbcba2f10a6ae1f87a20abc6afd6c7ada6eaaffeb030f77a8b76068fe0a40e0373b9fa6b66a29f51a757fae029
+Homepage: https://nginx.org
+Description: nginx web/proxy server - development headers
+ Nginx ("engine X") is a high-performance web and reverse proxy server
+ created by Igor Sysoev. It can be used both as a standalone web server
+ and as a proxy to reduce the load on back-end HTTP or mail servers.
+ .
+ This package provides development headers and necessary config scripts
+ for the nginx web/proxy server, useful to develop and link third party
+ additions to the Debian nginx web/proxy server packages.
+Commands: dh_nginx
+
+Package: nginx-doc
+Architecture: all
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 57
+Filename: ./nginx-doc_1.31.11.49.g86cdbf604-20270101.141222873339860_all.deb
+Size: 23116
+MD5sum: 79b80bc4578dd0a2a57a628f7ce8ed24
+SHA1: d572036378ce901510919a6886499284a9ca89e1
+SHA256: edb8802c4322e5da8cbde077e0ac1a219620e8268bea79ce05a53d0e25f40f76
+SHA512: 190d19a8f4a532461e8940e101311c64ba632aac4595828902c4585d996234cf7a41d0df37b949e409aa8d47ef8324a20702178ddd5e6af6fcf68ad81ef66fa3
+Homepage: https://nginx.org
+Description: small, powerful, scalable web/proxy server - documentation
+ Nginx ("engine X") is a high-performance web and reverse proxy server
+ created by Igor Sysoev. It can be used both as a standalone web server
+ and as a proxy to reduce the load on back-end HTTP or mail servers.
+ .
+ This package provides extra documentation to help unleash the power of Nginx.
+
+Package: nginx-extras
+Architecture: all
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 17
+Depends: libnginx-mod-http-geoip, libnginx-mod-http-image-filter, libnginx-mod-http-perl, libnginx-mod-http-xslt-filter, libnginx-mod-mail, libnginx-mod-stream, libnginx-mod-stream-geoip, libnginx-mod-http-auth-pam, libnginx-mod-http-cache-purge, libnginx-mod-http-dav-ext, libnginx-mod-http-echo, libnginx-mod-http-fancyindex, libnginx-mod-http-geoip2, libnginx-mod-http-headers-more-filter, libnginx-mod-http-subs-filter, libnginx-mod-http-uploadprogress, libnginx-mod-http-upstream-fair, libnginx-mod-nchan, libnginx-mod-stream-geoip2, nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~)
+Filename: ./nginx-extras_1.31.11.49.g86cdbf604-20270101.141222873339860_all.deb
+Size: 9644
+MD5sum: 00234b5d70d526d7a961baa0a5c587f8
+SHA1: 56510cf3c7c59e753f1c8d849e39d5deac6c3917
+SHA256: f5936b599ab860b80089c14f9f5523340203fa0983eed71568fee6366d73db4a
+SHA512: 4d602f28ceff11577989ead3d1273bb75e468c04a727424032f0b05dc409fa8d9131bd65f4cc8c17efd6b6f7e245f69d242e0c226ec259f47ea9cb7160f59d23
+Homepage: https://nginx.org
+Description: nginx web/proxy server (extended version)
+ Nginx ("engine X") is a high-performance web and reverse proxy server
+ created by Igor Sysoev. It can be used both as a standalone web server
+ and as a proxy to reduce the load on back-end HTTP or mail servers.
+ .
+ This metapackage provides a version of nginx with the standard modules, plus
+ extra features and modules such as the Perl module, which allows the
+ addition of Perl in configuration files.
+ .
+ STANDARD HTTP MODULES: Core, Access, Auth Basic, Auto Index, Browser, Empty
+ GIF, FastCGI, Geo, Limit Connections, Limit Requests, Map, Memcached, Proxy,
+ Referer, Rewrite, SCGI, Split Clients, UWSGI.
+ .
+ OPTIONAL HTTP MODULES: Addition, Auth Request, Charset, WebDAV, FLV, GeoIP,
+ Gunzip, Gzip, Gzip Precompression, Headers, HTTP/2, Image Filter, Index, Log,
+ MP4, Embedded Perl, Random Index, Real IP, Slice, Secure Link, SSI, SSL,
+ SSL Preread, Stub Status, Substitution, Thread Pool, Upstream, User ID, XSLT.
+ .
+ OPTIONAL MAIL MODULES: Mail Core, Auth HTTP, Proxy, SSL, IMAP, POP3, SMTP.
+ .
+ OPTIONAL STREAM MODULES: Stream, GeoIP, GeoIP2
+ .
+ THIRD PARTY MODULES: Auth PAM, Cache Purge, DAV Ext, Echo, Fancy Index,
+ GeoIP2, Headers More, Embedded Lua, HTTP Substitutions, Nchan, Upload Progress,
+ Upstream Fair Queue.
+
+Package: nginx-full
+Architecture: all
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 17
+Depends: libnginx-mod-http-auth-pam, libnginx-mod-http-dav-ext, libnginx-mod-http-echo, libnginx-mod-http-geoip2, libnginx-mod-http-subs-filter, libnginx-mod-http-upstream-fair, libnginx-mod-stream-geoip2, nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~)
+Filename: ./nginx-full_1.31.11.49.g86cdbf604-20270101.141222873339860_all.deb
+Size: 9500
+MD5sum: be439251e788d323048671f90fd9476d
+SHA1: 855cf43ead682a92800d46b60721b42fd6cd6d2a
+SHA256: a2a19d2ebdd141afb417894e89ca374b677aa7231b72e07c060a144bf269f11a
+SHA512: 1ad3987862f077d3aa295c93ca2d74a183bf6e780da3b1e5e332f49179475fe3775c5e2356bffa0e3cc9d9f91073ae9eb4b51d426512cb273fab233d3da2c87c
+Homepage: https://nginx.org
+Description: nginx web/proxy server (standard version with 3rd parties)
+ Nginx ("engine X") is a high-performance web and reverse proxy server
+ created by Igor Sysoev. It can be used both as a standalone web server
+ and as a proxy to reduce the load on back-end HTTP or mail servers.
+ .
+ This metapackage provides a version of nginx with the complete set of
+ standard modules included (but omitting some of those included in
+ nginx-extras).
+ .
+ STANDARD HTTP MODULES: Core, Access, Auth Basic, Auto Index, Browser, Empty
+ GIF, FastCGI, Geo, Limit Connections, Limit Requests, Map, Memcached, Proxy,
+ Referer, Rewrite, SCGI, Split Clients, UWSGI.
+ .
+ OPTIONAL HTTP MODULES: Addition, Auth Request, Charset, WebDAV, GeoIP, Gunzip,
+ Gzip, Gzip Precompression, Headers, HTTP/2, Image Filter, Index, Log, Real IP,
+ Slice, SSI, SSL, Stream, SSL Preread, Stub Status, Substitution, Thread  Pool,
+ Upstream, User ID, XSLT.
+ .
+ OPTIONAL MAIL MODULES: Mail Core, Auth HTTP, Proxy, SSL, IMAP, POP3, SMTP.
+ .
+ OPTIONAL STREAM MODULES: Stream Core, GeoIP, GeoIP2
+ .
+ THIRD PARTY MODULES: Auth PAM, DAV Ext, Echo, GeoIP2, HTTP Substitutions
+ Upstream Fair Queue.
+
+Package: nginx-light
+Architecture: all
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Source: nginx
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 17
+Depends: libnginx-mod-http-echo, nginx (>= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), nginx (<< 1:1.31.11.49.g86cdbf604-20270101.141222873339860.1~)
+Filename: ./nginx-light_1.31.11.49.g86cdbf604-20270101.141222873339860_all.deb
+Size: 9256
+MD5sum: f52c8cc3f29b63cf19bc611a002ea934
+SHA1: c206b6733a788902030d95de8f0a993712ce9da2
+SHA256: 9a0d83de55c7bec554d5e122b1102868a967fde38cf16ede7dd802b9aca4de41
+SHA512: ff48a568a31b4d8cccf1514339ffc6c5441badf47c538b666e2e59a15e495deb2845be9a23b0687eb719c66d21aa28cd153f3654b921c18514b9ea05e2462ddf
+Homepage: https://nginx.org
+Description: nginx web/proxy server (basic version)
+ Nginx ("engine X") is a high-performance web and reverse proxy server
+ created by Igor Sysoev. It can be used both as a standalone web server
+ and as a proxy to reduce the load on back-end HTTP or mail servers.
+ .
+ This metapackage provides a very light version of nginx with only the
+ minimal set of features and modules.
+ .
+ STANDARD HTTP MODULES: Core, Access, Auth Basic, Auto Index, Empty GIF,
+ FastCGI, Map, Proxy, Rewrite, SCGI, uWSGI.
+ .
+ OPTIONAL HTTP MODULES: Auth Request, Charset, Gzip, Gzip Precompression,
+ Headers, HTTP/2, Index, Log, Real IP, Slice, SSI, SSL, Stub Status, Thread
+ Pool, WebDAV, Upstream.
+ .
+ THIRD PARTY MODULES: Echo.
+
+Package: nginx
+Architecture: amd64
+Version: 1:1.31.11.49.g86cdbf604-20270101.141222873339860
+Priority: optional
+Section: httpd
+Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>
+Installed-Size: 1702
+Provides: httpd, httpd-cgi, nginx-abi-1.31.5-2
+Depends: nginx-common (= 1:1.31.11.49.g86cdbf604-20270101.141222873339860), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpcre2-8-0 (>= 10.47), libssl4 (>= 1:4.0.POST.CLANG.FORMAT.WEBKIT.3055.gca71549b92), zlib1g (>= 1:1.1.4)
+Breaks: nginx-core (<< 1.22.1-6~), nginx-extras (<< 1.22.1-6~), nginx-light (<< 1.22.1-6~)
+Replaces: nginx-core (<< 1.22.1-6~), nginx-extras (<< 1.22.1-6~), nginx-light (<< 1.22.1-6~)
+Filename: ./nginx_1.31.11.49.g86cdbf604-20270101.141222873339860_amd64.deb
+Size: 631116
+MD5sum: 3a777ecfe97c3fb22f11f7e25e805fdb
+SHA1: 90777e930d4f5c76213cd1f662761f83bcb397a4
+SHA256: 33ca4e783a2c1da78b91aeba630ca5afcf2cc53da11ec8788689d265be661791
+SHA512: 206bada82fc075ed515e7d8eff4d2d247f3a73d15a1ef3e8ddc00355c3ef10391d9fddec804fb053dbc63b06e1e34cbbfce756c574750a5c393fae7ad342e5d5
+Homepage: https://nginx.org
+Description: small, powerful, scalable web/proxy server
+ Nginx ("engine X") is a high-performance web and reverse proxy server
+ created by Igor Sysoev. It can be used both as a standalone web server
+ and as a proxy to reduce the load on back-end HTTP or mail servers.
+Commands: nginx
+
